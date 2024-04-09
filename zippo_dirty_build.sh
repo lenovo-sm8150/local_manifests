@@ -23,4 +23,4 @@ make installclean
 
 # fire up the building process and also log stdout
 # and stderrout
-brunch lineage_zippo-userdebug 2>&1 | tee zippo_make.log
+brunch lineage_zippo-ap1a-userdebug 2>&1 | tee zippo_make.log
