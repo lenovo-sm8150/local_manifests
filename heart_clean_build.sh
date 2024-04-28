@@ -18,8 +18,8 @@ source build/envsetup.sh
 
 # clean the out dir; comment out, if you want to do
 # a dirty build
+breakfast lineage_heart-ap1a-userdebug
 make -j9 ARCH=arm clean
-# make installclean
 
 # fire up the building process and also log stdout
 # and stderrout
