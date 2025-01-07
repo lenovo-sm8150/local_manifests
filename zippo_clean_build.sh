@@ -3,12 +3,12 @@
 # Original script by Nvertigo https://github.com/nvertigo/local_manifest
 
 # if you want to build without using ccache, comment
-# the next 4 lines
-#export USE_CCACHE=1
-#export CCACHE_DIR=~/mnt/.ccache
-#export CCACHE_MAX_SIZE=150G
-#export CCACHE_EXEC=$(which ccache)
-#ccache -M $CCACHE_MAX_SIZE
+# the next 5 lines
+export USE_CCACHE=1
+export CCACHE_DIR=~/mnt/.ccache
+export CCACHE_MAX_SIZE=500G
+export CCACHE_EXEC=$(which ccache)
+ccache -M $CCACHE_MAX_SIZE
 
 # we want all compiler messages in English
 export LANGUAGE=C

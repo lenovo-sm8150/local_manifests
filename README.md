@@ -8,26 +8,26 @@ Also please note that repopick.sh isn't always updated. Please check LineageOS G
 
 Starting from zero:
 ---------
-    # cd into your ROM's folder (IE, from scratch I would mkdir -p ~/android/lineage-21 && cd ~/android/lineage-21)
-    repo init -u https://github.com/LineageOS/android.git -b lineage-21.0 --git-lfs
+    # cd into your ROM's folder (IE, from scratch I would mkdir -p ~/android/lineage-22.1 && cd ~/android/lineage-22.1)
+    repo init -u https://github.com/LineageOS/android.git -b lineage-22.1 --git-lfs
     mkdir -p .repo/local_manifests
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/lenovo.xml > .repo/local_manifests/lenovo.xml
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/lenovo.xml > .repo/local_manifests/lenovo.xml
     repo sync
 
 If you've already synced Lineage-Sources:
 ----------
     # cd into your ROM's folder
     mkdir -p .repo/local_manifests
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/lenovo.xml > .repo/local_manifests/lenovo.xml
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/lenovo.xml > .repo/local_manifests/lenovo.xml
     repo sync
 
 Building
 ----------
     # cd into your ROM's folder
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/heart_clean_build.sh > heart_clean_build.sh
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/heart_dirty_build.sh > heart_dirty_build.sh
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/zippo_clean_build.sh > zippo_clean_build.sh
-    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-21/zippo_dirty_build.sh > zippo_dirty_build.sh
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/heart_clean_build.sh > heart_clean_build.sh
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/heart_dirty_build.sh > heart_dirty_build.sh
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/zippo_clean_build.sh > zippo_clean_build.sh
+    curl https://raw.githubusercontent.com/lenovo-sm8150/local_manifests/lineage-22.1/zippo_dirty_build.sh > zippo_dirty_build.sh
     ./heart_clean_build.sh // for heart clean builds
     ./heart_dirty_build.sh // for heart dirty builds
     ./zippo_clean_build.sh // for zippo clean builds
